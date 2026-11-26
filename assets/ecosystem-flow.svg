@@ -203,7 +203,7 @@
 
       <rect x="0" y="132" width="222" height="56" rx="8" fill="#0f172a" stroke="#1e293b"/>
       <text x="12" y="154" fill="#f8fafc" font-weight="700">ankalm</text>
-      <text x="166" y="154" fill="#fbbf24" font-size="10.5">local</text>
+      <text x="166" y="154" fill="#34d399" font-size="10.5">v0.1.0</text>
       <text x="12" y="172" fill="#94a3b8" font-size="10.5">Turkish LLM &amp; Multimodal</text>
 
       <rect x="0" y="198" width="222" height="56" rx="8" fill="#0f172a" stroke="#1e293b"/>

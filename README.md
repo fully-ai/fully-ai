@@ -12,7 +12,7 @@
 
 <!-- Live Identity & Ecosystem Badges -->
 <p>
-  <img src="https://img.shields.io/badge/Systems-23_Projects-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="23 Projects" />
+  <img src="https://img.shields.io/badge/Systems-23_Public_Repos-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="23 Public Repos" />
   <img src="https://img.shields.io/badge/Releases-v0.1.0_%E2%86%92_v0.3.0-8b5cf6?style=for-the-badge&logo=semanticrelease&logoColor=white" alt="Releases" />
   <img src="https://img.shields.io/badge/CI%2FCD-GitHub_Actions-10b981?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" />
   <img src="https://img.shields.io/badge/Runtime-Self--Hosted_Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Self-Hosted Docker" />
@@ -126,7 +126,7 @@
 | :--- | :---: | :---: | :---: | :--- |
 | [**localai-studio**](https://github.com/fully-ai/localai-studio) | ![Release](https://img.shields.io/github/v/release/fully-ai/localai-studio?style=flat-square&color=64748b) | ![CI](https://img.shields.io/github/actions/workflow/status/fully-ai/localai-studio/ci.yml?branch=main&style=flat-square) | `Python` `React` | Unified workspace for local inference backends, prompt evaluation & streaming chat |
 | [**documind**](https://github.com/fully-ai/documind) | ![Release](https://img.shields.io/github/v/release/fully-ai/documind?style=flat-square&color=10b981) | ![CI](https://img.shields.io/github/actions/workflow/status/fully-ai/documind/ci.yml?branch=main&style=flat-square) | `Python` | Hybrid BM25 + semantic TF-IDF search fused via Reciprocal Rank Fusion & citations |
-| **ankalm** *(local repo)* | ![Stage](https://img.shields.io/badge/Release-v0.1.0_Local-f59e0b?style=flat-square) | ![Tests](https://img.shields.io/badge/Tests-Local_Pytest-10b981?style=flat-square) | `Python` `PyTorch` | Independent Turkish causal LLM ecosystem trained from random init (`AnkaLM-Small` 15.7M & `SFT`, `AnkaLM-MoE` 15.1M/10.4M active, `AnkaLM-Edge` 3.2M, `AnkaLM-Vision-Base` 908K ViT); PDF/OCR, Excel (26-fn interpreter), DOCX/PPTX, Hybrid BM25+BiEncoder RAG, 9+ sandboxed tools & atomic resume (`4B`/`8B` are architecture-only blueprints) |
+| [**ankalm**](https://github.com/fully-ai/ankalm) | ![Release](https://img.shields.io/github/v/release/fully-ai/ankalm?include_prereleases&style=flat-square&color=10b981) | ![CI](https://img.shields.io/github/actions/workflow/status/fully-ai/ankalm/ci.yml?branch=main&style=flat-square) | `Python` `PyTorch` | Turkish-first local LLM ecosystem trained from random init (`AnkaLM-Small` 15.7M & `SFT`, `AnkaLM-MoE` 15.1M/10.4M active, `AnkaLM-Edge` 3.2M, `AnkaLM-Vision-Base` 973K multi-scale ViT); 15-stage PDF/OCR, Excel (26-fn formula interpreter), DOCX/PPTX, Hybrid BM25+BiEncoder RAG, 15 sandboxed tools & atomic checkpoint/resume (`4B`/`8B` are architecture-only blueprints) |
 
 ---
 
