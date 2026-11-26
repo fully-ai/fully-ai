@@ -5,14 +5,14 @@
 
 <!-- Animated Typing Sub-headline -->
 <a href="https://github.com/fully-ai?tab=repositories">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1100&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=42&lines=%3E+Building+21+self-hosted+systems+in+Go+%C2%B7+Rust+%C2%B7+C%2B%2B+%C2%B7+TypeScript+%C2%B7+Python;%3E+Distributed+SQL%2C+SIEM%2FXDR%2C+orchestration%2C+event+streaming+%26+3D+engine;%3E+Zero-dependency+infrastructure+%E2%80%94+tested%2C+containerized+%26+CI-verified" alt="Animated terminal typing tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1100&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=42&lines=%3E+Building+23+self-hosted+systems+in+Go+%C2%B7+Rust+%C2%B7+C%2B%2B+%C2%B7+TypeScript+%C2%B7+Python;%3E+Distributed+SQL%2C+x86_64+OS%2C+Turkish+LLM%2C+SIEM%2FXDR+%26+3D+engine;%3E+Zero-dependency+infrastructure+%E2%80%94+tested%2C+containerized+%26+local-first" alt="Animated terminal typing tagline" />
 </a>
 
 <br/>
 
 <!-- Live Identity & Ecosystem Badges -->
 <p>
-  <img src="https://img.shields.io/badge/Systems-21_Public_Repos-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="21 Public Repos" />
+  <img src="https://img.shields.io/badge/Systems-23_Projects-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="23 Projects" />
   <img src="https://img.shields.io/badge/Releases-v0.1.0_%E2%86%92_v0.3.0-8b5cf6?style=for-the-badge&logo=semanticrelease&logoColor=white" alt="Releases" />
   <img src="https://img.shields.io/badge/CI%2FCD-GitHub_Actions-10b981?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" />
   <img src="https://img.shields.io/badge/Runtime-Self--Hosted_Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Self-Hosted Docker" />
@@ -72,7 +72,7 @@
 ## 🗺️ Live Ecosystem Topology
 
 <div align="center">
-  <img src="./assets/ecosystem-flow.svg" width="100%" alt="fully-ai 21-system animated ecosystem architecture diagram" />
+  <img src="./assets/ecosystem-flow.svg" width="100%" alt="fully-ai 23-system animated ecosystem architecture diagram" />
 </div>
 
 <div align="center">
@@ -126,6 +126,7 @@
 | :--- | :---: | :---: | :---: | :--- |
 | [**localai-studio**](https://github.com/fully-ai/localai-studio) | ![Release](https://img.shields.io/github/v/release/fully-ai/localai-studio?style=flat-square&color=64748b) | ![CI](https://img.shields.io/github/actions/workflow/status/fully-ai/localai-studio/ci.yml?branch=main&style=flat-square) | `Python` `React` | Unified workspace for local inference backends, prompt evaluation & streaming chat |
 | [**documind**](https://github.com/fully-ai/documind) | ![Release](https://img.shields.io/github/v/release/fully-ai/documind?style=flat-square&color=10b981) | ![CI](https://img.shields.io/github/actions/workflow/status/fully-ai/documind/ci.yml?branch=main&style=flat-square) | `Python` | Hybrid BM25 + semantic TF-IDF search fused via Reciprocal Rank Fusion & citations |
+| **ankalm** *(local repo)* | ![Stage](https://img.shields.io/badge/Release-v0.1.0_Local-f59e0b?style=flat-square) | ![Tests](https://img.shields.io/badge/Tests-Local_Pytest-10b981?style=flat-square) | `Python` `PyTorch` | Independent Turkish causal LLM ecosystem trained from random init (`AnkaLM-Small` 15.7M & `SFT`, `AnkaLM-MoE` 15.1M/10.4M active, `AnkaLM-Edge` 3.2M, `AnkaLM-Vision-Base` 908K ViT); PDF/OCR, Excel (26-fn interpreter), DOCX/PPTX, Hybrid BM25+BiEncoder RAG, 9+ sandboxed tools & atomic resume (`4B`/`8B` are architecture-only blueprints) |
 
 ---
 
@@ -134,6 +135,14 @@
 | System | Release | CI | Stack | Capabilities |
 | :--- | :---: | :---: | :---: | :--- |
 | [**astra-engine**](https://github.com/fully-ai/astra-engine) | ![Release](https://img.shields.io/github/v/release/fully-ai/astra-engine?include_prereleases&style=flat-square&color=f59e0b) | ![CI](https://img.shields.io/github/actions/workflow/status/fully-ai/astra-engine/ci.yml?branch=main&style=flat-square) | `C++20` `OpenGL` | Cross-platform 3D game engine & visual editor: ECS, glTF/GLB importer, PBR + shadow maps, physics/colliders, AstraScript bytecode VM & sample game |
+
+---
+
+### 🖥️ Operating Systems & Kernel
+
+| System | Release | CI | Stack | Capabilities |
+| :--- | :---: | :---: | :---: | :--- |
+| [**aetheros**](https://github.com/fully-ai/aetheros) | ![Release](https://img.shields.io/github/v/release/fully-ai/aetheros?include_prereleases&style=flat-square&color=06b6d4) | ![CI](https://img.shields.io/github/actions/workflow/status/fully-ai/aetheros/ci.yml?branch=main&style=flat-square) | `Rust` `x86_64` | Independent 64-bit `x86_64` OS: Limine v3 UEFI/BIOS boot, PMM+COW, 4-level VMM (`W^X`), 1000 Hz PIT scheduler, Ring 3 `SYSCALL`/IPC, `AetherFS` (`>= 1 PiB` WAL), UUID ACLs, fuzz-tested ELF64 loader, `aethersh` + 60+ CLI tools, USB BOT/FAT32, wired Ethernet TCP/IP/TLS stack & `1280x800` desktop with 8 GUI apps (per-AP SMP, dynamic ELF & Wi-Fi planned) |
 
 <br/>
 
@@ -149,7 +158,7 @@
 | 1. Self-Hosted First     -> Single-binary / Docker Compose ready, zero SaaS lock  |
 | 2. Verifiable Security   -> Audited with devguard AST SAST + entropy secret scan  |
 | 3. Deterministic Testing -> Reproducible unit & integration suites in GitHub CI   |
-| 4. Polyglot Precision    -> Go (infra/SIEM), Rust (DB/sync), C++20 (3D), TS/Py  |
+| 4. Polyglot Precision    -> Go (infra/SIEM), Rust (DB/sync/OS), C++20 (3D), TS/Py|
 +-----------------------------------------------------------------------------------+
 ```
 

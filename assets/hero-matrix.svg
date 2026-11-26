@@ -95,8 +95,8 @@
       <rect x="360" y="0" width="84" height="28" rx="8" fill="#0f172a" stroke="#facc15" stroke-opacity="0.8"/>
       <text x="402" y="18" text-anchor="middle" fill="#fde047">Python</text>
 
-      <rect x="454" y="0" width="150" height="28" rx="8" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.8"/>
-      <text x="529" y="18" text-anchor="middle" fill="#e9d5ff">21 Public Systems</text>
+      <rect x="454" y="0" width="178" height="28" rx="8" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.8"/>
+      <text x="543" y="18" text-anchor="middle" fill="#e9d5ff">23 Self-Hosted Systems</text>
     </g>
   </g>
 
@@ -124,7 +124,7 @@
       <circle cx="905" cy="236" r="4.5" fill="#c084fc" filter="url(#glow)"/>
     </g>
 
-    <text x="905" y="140" text-anchor="middle" fill="#f8fafc" font-size="18" font-weight="800" class="mono">21</text>
+    <text x="905" y="140" text-anchor="middle" fill="#f8fafc" font-size="18" font-weight="800" class="mono">23</text>
     <text x="905" y="157" text-anchor="middle" fill="#67e8f9" font-size="9.5" font-weight="600" class="mono">SYSTEMS</text>
   </g>
 </svg>
